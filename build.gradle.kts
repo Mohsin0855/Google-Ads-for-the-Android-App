@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.photoeditor.core.ads"
+    namespace = "com.example.core.ads"
     compileSdk = 36
 
     defaultConfig {

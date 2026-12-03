@@ -1,6 +1,6 @@
 # Android Ads & App Events Library (`:core:ads`)
 
-A reusable Android library module (`com.example.photoeditor.core.ads`) for **Google AdMob** monetization, **UMP GDPR Consent**, **Firebase Remote Config**, **Google Play Billing** (ad-free subscription gating), and **Firebase Analytics App Event Tracking**, built for **Jetpack Compose** (with View/XML interoperability).
+A reusable Android library module (`com.example.core.ads`) for **Google AdMob** monetization, **UMP GDPR Consent**, **Firebase Remote Config**, **Google Play Billing** (ad-free subscription gating), and **Firebase Analytics App Event Tracking**, built for **Jetpack Compose** (with View/XML interoperability).
 
 ---
 
@@ -130,7 +130,7 @@ android {
 
 ### 3.1 Subclass `AdsManager` in `:app`
 
-Create `AppAdsManager` in your `:app` module extending `com.example.photoeditor.core.ads.ads.AdsManager`:
+Create `AppAdsManager` in your `:app` module extending `com.example.core.ads.ads.AdsManager`:
 
 ```kotlin
 class AppAdsManager(
@@ -247,7 +247,7 @@ class AppAdsManager(
 
 ### 3.2 Initialize Koin & Billing in `Application`
 
-`adsModule` (from `com.example.photoeditor.core.ads.di.adsModule`) provides `BillingManager`, `SharedPrefs`, and `RemoteConfigManager`. Register `adsModule` and bind your `AppAdsManager`:
+`adsModule` (from `com.example.core.ads.di.adsModule`) provides `BillingManager`, `SharedPrefs`, and `RemoteConfigManager`. Register `adsModule` and bind your `AppAdsManager`:
 
 ```kotlin
 val appModule = module {
@@ -418,7 +418,7 @@ adsManager.disableAdResumeOnTime()
 
 ## 5. App Events / Event Tracking Implementation
 
-The library provides user-journey event tracking in `com.example.photoeditor.core.ads.eventTracking` backed by Firebase Analytics (`Tracking.logEvent`), plus automatic `iaa_*` ad lifecycle events inside every `AdUnit`.
+The library provides user-journey event tracking in `com.example.core.ads.eventTracking` backed by Firebase Analytics (`Tracking.logEvent`), plus automatic `iaa_*` ad lifecycle events inside every `AdUnit`.
 
 ### 5.1 Navigation State (`AppScreenState`)
 

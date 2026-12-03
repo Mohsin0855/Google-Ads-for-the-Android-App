@@ -24,8 +24,8 @@ Before adding any ad to `:app` or `:feature:*`:
 
 ## 2. Adapt `:core:ads` to the Host App
 
-If `:core:ads` was copied from PhotoEditor into a new app with a different package/namespace:
-1. Update `namespace` in `core/ads/build.gradle.kts` (if needed) and update package/imports to match the host app's `:core:ads` package (or keep `com.example.photoeditor.core.ads` if shared).
+If `:core:ads` was copied from your app into a new app with a different package/namespace:
+1. Update `namespace` in `core/ads/build.gradle.kts` (if needed) and update package/imports to match the host app's `:core:ads` package (or keep `com.example.core.ads` if shared).
 2. Keep the host app's `SharedPrefs` keys, `RemoteConfigManager` keys, and `BillingManager` SKUs (keeping `isPurchasedFlow: StateFlow<Boolean>` so Compose views react immediately on purchase).
 3. Verify `:core:ads` retains:
     - `BaseAds.initMobileAds()` 3-second adapter timeout fallback (prevents stalled mediation adapters from blocking `_initFinished`).
