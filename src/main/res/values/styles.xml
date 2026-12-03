@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="ThemePanda" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorAds</item>
+        <item name="colorPrimaryDark">@color/colorAds</item>
+        <item name="colorAccent">@color/colorAds</item>
+    </style>
+</resources>

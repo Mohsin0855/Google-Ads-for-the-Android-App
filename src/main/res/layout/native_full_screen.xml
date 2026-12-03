@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.gms.ads.nativead.NativeAdView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_native_color">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.google.android.gms.ads.nativead.MediaView
+            android:id="@+id/ad_media"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_above="@+id/ad_headline"
+            android:layout_marginBottom="10dp" />
+
+        <ImageView
+            android:id="@+id/ad_app_icon"
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:layout_alignTop="@id/ad_headline"
+            android:layout_alignBottom="@id/ad_advertiser"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="16dp"
+            android:adjustViewBounds="true"
+            android:src="#FF67C6EB" />
+
+        <TextView
+            android:id="@+id/ad_tag"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_above="@id/ad_body"
+            android:layout_marginStart="12dp"
+            android:layout_toEndOf="@id/ad_app_icon"
+            android:background="@drawable/bg_ads_tag"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:padding="4dp"
+            android:text="Ad"
+            android:textColor="@color/white"
+            android:textSize="8sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/ad_headline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_above="@id/ad_body"
+            android:layout_alignTop="@id/ad_tag"
+            android:layout_alignBottom="@id/ad_tag"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="16dp"
+            android:layout_toEndOf="@id/ad_tag"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textAllCaps="true"
+            android:textColor="@color/adsTitle"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            tools:text="Ad headline" />
+
+        <TextView
+            android:id="@+id/ad_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_above="@id/ad_advertiser"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="2dp"
+            android:layout_toEndOf="@id/ad_app_icon"
+            android:ellipsize="end"
+            android:textColor="@color/adsBody"
+            android:textSize="12sp"
+            tools:text="Ad body" />
+
+        <TextView
+            android:id="@+id/ad_advertiser"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_above="@+id/ad_call_to_action"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:layout_toEndOf="@id/ad_app_icon"
+            android:gravity="bottom"
+            android:lines="1"
+            android:textColor="@color/adsBody"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            tools:text="Sponsored" />
+
+        <TextView
+            android:id="@+id/ad_call_to_action"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_margin="16dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_button_native"
+            android:clickable="false"
+            android:gravity="center_horizontal"
+            android:padding="10dp"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            tools:text="INSTALL" />
+
+    </RelativeLayout>
+</com.google.android.gms.ads.nativead.NativeAdView>

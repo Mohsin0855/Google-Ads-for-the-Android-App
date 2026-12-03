@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAds">#EE13D8</color>
+    <color name="bg_native_color">#1AEE13D8</color>
+    <color name="white">ffffff</color>
+    <color name="black">000000</color>
+    <color name="colorShimmerBG">#28292B</color>
+    <color name="colorShimmerItem">#737476</color>
+    <color name="adsTitle">#FFFFFF</color>
+    <color name="adsBody">#717680</color>
+    <color name="gradientStart">#E31896</color>
+    <color name="gradientEnd">#E3182C</color>
+</resources>
